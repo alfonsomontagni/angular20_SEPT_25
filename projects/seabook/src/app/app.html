@@ -1,2 +1,12 @@
-<app-navbar></app-navbar>
-<router-outlet />
+    <mat-sidenav-container>
+      <mat-sidenav #sidenav mode="side" fixedInViewport>
+        <app-navbar />
+      </mat-sidenav>
+      
+      <div>
+        <button mat-icon-button (click)="sidenav.toggle()">
+          <mat-icon>list</mat-icon>
+        </button>
+        <router-outlet />
+      </div>
+    </mat-sidenav-container>
